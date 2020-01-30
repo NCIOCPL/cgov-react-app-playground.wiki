@@ -9,7 +9,7 @@ SYNTAX EXAMPLE:
 * feature file can only have ONE background
 * background will be executed before each scenario, but after Before(()=>{some code});
 
-**Below is example of steps Keywords**
+*Below is example of steps Keywords*
 
 **Scenario**: description of some action
 
