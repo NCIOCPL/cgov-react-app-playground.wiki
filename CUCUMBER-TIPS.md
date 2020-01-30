@@ -58,6 +58,8 @@ _it is using keywords 'Scenario Outline' and 'Examples' table with columns separ
 
 * **Before(()=>{});** implemented in stepDefinition(home.js) will be executed before **Background**:
 
+* **beforeEach(()=>{}; before each scenario, and before background
+
 * Atom editor has a plugin 'Step definition generator' which will generate folder, something.js file and implement all the steps from specified Feature.feature
 
 * VSCode has an extension 'Gherkin step autocomplete' that will suggest all existing steps for your Feature.feature file - just start typing Then, And, When and it will prompt what has already been declared in existing files
