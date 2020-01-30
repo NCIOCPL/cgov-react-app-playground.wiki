@@ -15,7 +15,7 @@ SYNTAX EXAMPLE:
 **When** user clicks on search button
 **Then** search is executed
 **And** something else
-But something else
+**But** something else
 
 **Below is example of passing a parameter to the test**
 
