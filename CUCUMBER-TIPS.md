@@ -42,7 +42,7 @@ _it is using keywords 'Scenario Outline' and 'Examples' table with columns separ
 
 **When** user clicks on search button
 
-**Then** "<result>" is displayed and value is <"values">
+**Then** <result> is displayed and value is <values>
 
 **Examples:**
 
