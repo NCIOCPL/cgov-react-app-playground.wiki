@@ -11,10 +11,10 @@ SYNTAX EXAMPLE:
 
 **Below is example of steps Keywords**
 
-Scenario: description of some action
-When user clicks on search button
-Then search is executed
-And something else
+**Scenario**: description of some action
+**When** user clicks on search button
+**Then** search is executed
+**And** something else
 But something else
 
 **Below is example of passing a parameter to the test**
