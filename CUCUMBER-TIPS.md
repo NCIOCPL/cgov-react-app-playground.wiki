@@ -67,4 +67,4 @@ _it is using keywords 'Scenario Outline' and 'Examples' table with columns separ
 * cypress.json can contain certain properties, ex.:
 `"env": {
   "baseUrl" : "http://localhost:3000/"
-  }`
+  }` which can be retrieved by calling it `Cypress.env('baseUrl')`
