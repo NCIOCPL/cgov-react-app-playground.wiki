@@ -52,7 +52,7 @@ _it is using keywords 'Scenario Outline' and 'Examples' table with columns separ
 
 
 
-##NOTES
+## NOTES
 
 * CYPRESS/INTEGRATION/COMMON/index.js contains all common (shared) step definitions across all feature files
 
