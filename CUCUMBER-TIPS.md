@@ -1,5 +1,5 @@
 
-SYNTAX EXAMPLE:
+# FEATURE FILE SYNTAX EXAMPLES
 
 **Feature:** some feature description to test
 
@@ -22,7 +22,7 @@ SYNTAX EXAMPLE:
 **But** something else
 
 
-**Below is example of passing a parameter to the test**
+## Below is example of passing a parameter to the test
 
 **Scenario**: description of some action
 
@@ -34,7 +34,7 @@ SYNTAX EXAMPLE:
 
 * "results" is a string parameter that will be passed to the step definition
 
-**Below is an example of running the same test against multiple sets of data**
+## Below is an example of running the same test against multiple sets of data**
 
 _it is using keywords 'Scenario Outline' and 'Examples' table with columns separated with pipes_
 
