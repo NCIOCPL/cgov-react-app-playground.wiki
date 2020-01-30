@@ -61,5 +61,5 @@ _it is using keywords 'Scenario Outline' and 'Examples' table with columns separ
 * Atom editor has a plugin 'Step definition generator' which will generate folder, something.js file and implement all the steps from specified Feature.feature
 
 * VSCode has an extension 'Gherkin step autocomplete' that will suggest all existing steps for your Feature.feature file - just start typing Then, And, When and it will prompt what has already been declared in existing files
-* adding the following line ""/// <reference types="Cypress" /> "" in your .js file will enable cypress code intelliSense feature in VSCode 
+* adding the following line /././ <reference types="Cypress" /> in your .js file will enable cypress code intelliSense feature in VSCode 
 
