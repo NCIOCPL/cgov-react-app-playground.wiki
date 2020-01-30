@@ -25,9 +25,13 @@ SYNTAX EXAMPLE:
 **Below is example of passing a parameter to the test**
 
 **Scenario**: description of some action
+
 **When** user clicks on search button
+
 **Then** search is executed
+
 **And** "results" are displayed
+
 * "results" is a string parameter that will be passed to the step definition
 
 **Below is an example of running the same test against multiple sets of data**
@@ -35,11 +39,15 @@ SYNTAX EXAMPLE:
 _it is using keywords 'Scenario Outline' and 'Examples' table with columns separated with pipes_
 
 **Scenario Outline**: description of some action
+
 **When** user clicks on search button
+
 **Then** "<result>" is displayed and value is <"values">
 
 **Examples:**
+
 |result|value|
+
 |cancer|metastatic|
 
 
