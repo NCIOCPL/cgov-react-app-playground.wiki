@@ -25,3 +25,14 @@
 This should not be done via Github. 
 
 
+### React Best Practices
+> Should I useState or useReducer?
+
+[https://kentcdodds.com/blog/should-i-usestate-or-usereducer](https://kentcdodds.com/blog/should-i-usestate-or-usereducer)
+
+```
+TLDR:
+- When it's just an independent element of state you're managing: useState
+- When one element of your state relies on the value of another element of your state in order to update: useReducer
+```
+
