@@ -36,3 +36,5 @@ TLDR:
 - When one element of your state relies on the value of another element of your state in order to update: useReducer
 ```
 
+* Functions, Components and Functional Components should only do one thing.  If you don't understand what it is doing, it is too complex and will be impossible to write tests for anyway.
+
