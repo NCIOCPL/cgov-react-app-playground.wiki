@@ -5,6 +5,8 @@
    1. The test scripts shall be named `<module/component>.test.js`.
    1. If the module exports multiple functions, then it is best break up the tests into files named `<module/component>.<function>.test.js`. The key thing is to ensure the test file is not thousands of lines and hard to determine what tests exist. (Remember, you have positive and negative tests, and usually multiple permutations...) 
 
+When testing react components be sure to avoid common React Testing Library mistakes - https://kentcdodds.com/blog/common-mistakes-with-react-testing-library.
+
 ### Source Control
 #### Commits
 1. There should only be 1 github issue per commit. And unless extreme circumstances, 1 commit per github issue.
