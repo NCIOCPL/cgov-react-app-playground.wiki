@@ -28,6 +28,12 @@ This should not be done via Github.
 
 
 ### React Best Practices
+> Should I useEffect or useCallback?
+```
+- If it involves updating something NOT requiring of user interaction: useEffect
+- If it involves updating something because of user interaction: useCallback
+```
+
 > Should I useState or useReducer?
 
 [https://kentcdodds.com/blog/should-i-usestate-or-usereducer](https://kentcdodds.com/blog/should-i-usestate-or-usereducer)
