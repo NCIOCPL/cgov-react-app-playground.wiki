@@ -46,3 +46,4 @@ TLDR:
 
 * Functions, Components and Functional Components should only do one thing.  If you don't understand what it is doing, it is too complex and will be impossible to write tests for anyway.
 
+[React Project Linter Configs](react-project-linter-configs) - These apply to many of our JS apps as well.
