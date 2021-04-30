@@ -11,6 +11,8 @@ Most of the links go to a web page with some sort of table that lists which rule
     * `react-hooks/exhaustive-deps` - this would require us to name all vars used in our useEffect hooks.
 * [plugin:jsx-a11y/recommended](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y#rule-strictness-in-different-modes) - This plugin enforces accessibility for JSX elements.
 * [plugin:jest/recommended](https://github.com/jest-community/eslint-plugin-jest#rules) - This plugin enforces Jest testing best practices.
-  * 
+  * Additional Rules:
+    * 
+* [plugin:jest/recommended](https://github.com/jest-community/eslint-plugin-jest#rules) - Jest style rules. (These are all the items marked as "style" on the documentation page.)
 * [plugin:testing-library/react](https://github.com/testing-library/eslint-plugin-testing-library#supported-rules) - These are the React Testing-Library recommended rules. On the documentation page look for React under the configurations column to see what is enabled by that config. (They don't have a "recommended" since they have recommendations for each framework)
 * [plugin:prettier/recommended](https://github.com/prettier/eslint-plugin-prettier#recommended-configuration) - So this rule *MUST* come last. This uses your prettier config to check the code, also it disables some rules from other plugins that would be a conflict or a duplication.
