@@ -47,3 +47,12 @@ TLDR:
 * Functions, Components and Functional Components should only do one thing.  If you don't understand what it is doing, it is too complex and will be impossible to write tests for anyway.
 
 [React Project Linter Configs](react-project-linter-configs) - These apply to many of our JS apps as well.
+
+
+## Using @nciocpl scoped packages
+
+For projects using packages from the NCIDS or any other projects using the @nciocpl organizational namespace, configure the organization by adding the following to your `.npmrc` file:
+```
+@nciocpl:registry=https://npm.pkg.github.com
+```
+
