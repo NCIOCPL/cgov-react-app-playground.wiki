@@ -1,6 +1,6 @@
 Welcome to the cgov-react-app-playground wiki!
 
-# Important Links
+## Important Links
 * [React App Coding Standards](The-Way)
 
 ## Releasing the `cgov-react-app-playground` 
