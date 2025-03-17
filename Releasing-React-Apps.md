@@ -34,7 +34,8 @@
    2. Download the `build-artifact` from the Artifacts section of the workflow Summary page.
    3. Rename the `build-artifact.zip` file to `<app_repo_name>.vX.Y.Z.zip`
       * e.g. `glossary-app.v1.3.0.zip`
-   4. Copy the commit hash in the build.json out of the artifact
+   4. `unzip r4r-app.v3.0.0.zip build-info.json`
+   4. Copy the commit hash in the `build-info.json` out of the artifact
    5. Create the release
       * `hub release create -a <app_repo_name>.vX.Y.Z.zip -t <COMMIT_HASH> -m "vX.Y.Z Release" vX.Y.Z`
 5. Upload the Application (You need access to Akamai for this and have ssh configured correctly for the upload account)
