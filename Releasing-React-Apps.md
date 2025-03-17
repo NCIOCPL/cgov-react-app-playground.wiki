@@ -5,6 +5,8 @@
    1. Checkout develop
    2. `git checkout -b release/vX.Y.Z`
       * Where vX.Y.Z is an actual version number, e.g., v1.2.3. (This should be greater than whatever the current version is)
+   3. `nvm use`
+      * Just to make sure you are using the correct node/npm for the app
    3. `npm ci`
    4. `npm version --git-tag-version false X.Y.Z`
       * **NOTE** There is no `v` at the beginning of the version!!
