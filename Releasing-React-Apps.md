@@ -31,13 +31,14 @@
       * `git push`
 4. Create the release
    1. Go to github actions and find the workflow for the push of main.
-   2. Download the `build-artifact` from the Artifacts section of the workflow Summary page.
+   2. Download the `build-artifact` from the Artifacts section of the workflow Summary page to a **temporary location outside of your clone**.
    3. Rename the `build-artifact.zip` file to `<app_repo_name>.vX.Y.Z.zip`
       * e.g. `glossary-app.v1.3.0.zip`
    4. `unzip r4r-app.v3.0.0.zip build-info.json`
    4. Copy the commit hash in the `build-info.json` out of the artifact
    5. Create the release
       * `hub release create -a <app_repo_name>.vX.Y.Z.zip -t <COMMIT_HASH> -m "vX.Y.Z Release" vX.Y.Z`
+        * **NOTE:** Hub must be run from within a GitHub clone.
 5. Upload the Application (You need access to Akamai for this and have ssh configured correctly for the upload account)
    1. `scp <zip_file> <NS_HOST>:/<CP_CODE>/<app_repo_name>/<zip_file>`
       * `<zip_file>` is the name of the zipfile you made above
