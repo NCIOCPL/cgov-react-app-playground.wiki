@@ -26,7 +26,7 @@
    4. Make sure you are up to date
       * `git pull`
    3. Merge the release branch
-      * `git merge --no-ff release/vX.Y.Z -m "Merging release vX.Y.Z"`
+      * `git merge --no-ff origin/release/vX.Y.Z -m "Merging release vX.Y.Z"`
    4. Push the main branch
       * `git push`
 4. Create the release
