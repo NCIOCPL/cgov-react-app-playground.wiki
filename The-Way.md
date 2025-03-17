@@ -13,13 +13,12 @@ When testing react components be sure to avoid common React Testing Library mist
 2. The commit message should begin with the number, and contain a short message for the first line. (e.g `(#33) Fixing Chicken Problems`). The following lines should have enough detail that you can easily see in the history why something might have changed, but no so much that it is a book.
 
 #### Pull Requests
-**FROM A FORK** 
 (e.g. a pr by an individual to a feature branch, develop, release, etc)
-1. Pull requests FROM A FORK should contain only 1 github issue, unless you have some issues that are closely related. (This means, based on our commit rules, a pull request should ideally be 1 commit.)
+1. Pull requests should contain only 1 github issue, unless you have some issues that are closely related. (This means, based on our commit rules, a pull request should ideally be 1 commit.)
 2. The Pull request message body should list the issues it closes, as well as information about what the commit fixes
 3. The Pull request title should list the issue number it is closing, along with a short descriptive text
    * If you follow the 1 commit/1 PR practice, Github rewards you with automatically populating the title and body as defined here. You only need to add the closes statement. 
-4. Pull requests FROM A FORK should use the "[Rebase and Merge](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#rebase-and-merge-your-pull-request-commits)" option in Github. This does not leave dirty commit messages all over the place.
+4. Pull requests should use the "[Rebase and Merge](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#rebase-and-merge-your-pull-request-commits)" option in Github. This does not leave dirty commit messages all over the place.
 
 
 **FROM ANOTHER BRANCH**
