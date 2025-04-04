@@ -45,7 +45,7 @@
    2. Download the `build-artifact` from the Artifacts section of the workflow Summary page to a **temporary location outside of your clone**.
    3. Rename the `build-artifact.zip` file to `<app_repo_name>.vX.Y.Z.zip`
       * e.g. `glossary-app.v1.3.0.zip`
-   4. `unzip r4r-app.v3.0.0.zip build-info.json`
+   4. `unzip -p r4r-app.v3.0.0.zip build-info.json` to print the file to your console.
    4. Copy the commit hash in the `build-info.json` out of the artifact
    5. Create the release
       * `hub release create -a <app_repo_name>.vX.Y.Z.zip -t <COMMIT_HASH> -m "vX.Y.Z Release" vX.Y.Z`
