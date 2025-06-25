@@ -20,7 +20,7 @@
    4. Apply bug fixes to release branch as needed. Repeat.
 3. (NEED TO BE ADMIN) Merge the release to main
    1. Make a fresh clone of the repo to a temporary location
-   2. `git log release/vX.Y.Z` and verify the HEAD commit hash matches what you see for that branch in github.
+   2. `git log origin/release/vX.Y.Z` and verify the HEAD commit hash matches what you see for that branch in github.
    3. Checkout main (it might be still called master)
       * `git checkout main`
    4. Make sure you are up to date
@@ -31,7 +31,7 @@
       * `git push`
 3. (NEED TO BE ADMIN) Merge the release to develop
    1. Make a fresh clone of the repo to a temporary location
-   2. `git log release/vX.Y.Z` and verify the HEAD commit hash matches what you see for that branch in github.
+   2. `git log origin/release/vX.Y.Z` and verify the HEAD commit hash matches what you see for that branch in github.
    3. Checkout develop
       * `git checkout develop`
    4. Make sure you are up to date
